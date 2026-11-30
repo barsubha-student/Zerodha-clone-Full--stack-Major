@@ -1,0 +1,14 @@
+.universe img {
+  max-width: 200px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.universe p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #424242;
+  max-width: 350px;
+  margin: auto;
+}

@@ -1,0 +1,17 @@
+.pricing-img img{
+    width: 80%;
+    margin-top: 4rem;
+}
+.Brokerage h2{
+    font-size: 1.2rem;
+    opacity: 0.7;
+}
+.Brokerage p{
+    font-size: 13px;
+}
+.Brokerage a{
+    font-size: 1rem;
+}
+.Brokerage li{
+    font-size: 13px;
+}

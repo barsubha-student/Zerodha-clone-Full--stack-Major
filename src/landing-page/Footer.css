@@ -1,0 +1,39 @@
+.link-style a{
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 15px;
+    color: gray;
+    font-size: 15px;
+}
+h3{
+    font-size: 1.4rem;
+    color: gray;
+    margin-bottom: 1.2rem;
+}
+.link-style p{
+    font-size: 13px;
+}
+.link {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.link a{
+    color: gray;
+}
+hr{
+    opacity: 0.2;
+}
+span i{
+    font-size: 20px;
+    margin-left: 12px;
+    opacity: 0.7;
+    cursor:pointer;
+    
+}
+.link-style p a{
+    color: blue;
+}
+a{
+    text-decoration: none;
+}
